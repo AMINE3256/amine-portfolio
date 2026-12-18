@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amine-ouldelfaquir.github.io/amine-portfolio/sitemap.xml
